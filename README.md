@@ -1,5 +1,5 @@
-# Arca releases
+# Arca
 
-Download Arca from the [Releases](../../releases) page.
+Browse files and compare folders.
 
-This repository is for application releases only.
+[Download for Windows x64 and macOS (Apple silicon)](https://github.com/d-grigoropoulos/arca-releases/releases)
